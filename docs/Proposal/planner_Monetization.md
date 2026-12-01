@@ -1,23 +1,12 @@
 # Business Model — GRAZE
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · **Business Model** · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D07-BM` | v1.1 | `Draft` | 기획자 | 대표 (승인) | 2026-11-23 | [밸런스](planner_Balance.md) · [서버·데이터](developer_Server_Data.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D07-BM` · v1.1 · `Draft` · 기획자
 
 ## 1. 목적
-**어떻게 돈을 벌지** 정하는 문서임.
-> 지금 구현: 수익화 없음. 게임 안 재화도 없음 (생존 시간 · 최고 기록만).
+수익 모델을 정의합니다.
+> 지금 구현: 수익화 없습니다. 게임 안 재화도 없음 (생존 시간 · 최고 기록만).
 
 ## 2. Business Model 구조
 | 항목 | 결정 (제안) | 이유 |
@@ -48,7 +37,7 @@
   광고 제거 : 하루 구매 0.3% (3명) × ₩2,500 × (1 − 0.15)                = ₩6,375
   합계 약 ₩13,000 / 일 → 약 ₩39만 / 월
 ```
-> eCPM · 구매율은 가정임. 스토어 수수료는 소규모 개발자 15%로 가정했음.
+> eCPM · 구매율은 가정입니다. 스토어 수수료는 소규모 개발자 15%로 가정했음.
 
 ## 6. 예외 처리
 | 상황 | 처리 |

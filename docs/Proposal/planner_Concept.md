@@ -1,22 +1,11 @@
 # 게임 컨셉 — GRAZE
 
-> 문서 세트: [목차](common_Index.md) · 기획: **컨셉** · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D01-CONCEPT` | v1.1 | `Review` | 기획자 | — | 2026-11-23 | [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D01-CONCEPT` · v1.1 · `Review` · 기획자
 
 ## 기획 의도
-> 기획자가 정한 방향임. 아래 "개요"부터는 지금 코드 · 씬에 구현된 내용임.
+> 개요부터는 현재 코드와 씬에서 확인한 구현 내용을 기록합니다.
 
 | 항목 | 내용 |
 |---|---|
@@ -98,7 +87,7 @@ flowchart TD
 ```
 
 ## 화면에 있는 요소
-화면 내 위치는 씬 캡처 첨부 필요 (담당: 기획자). 아래는 코드 · 씬 기준 요소 목록. 아래는 코드 · 씬에 있는 요소 목록임.
+화면 내 위치는 씬 캡처 첨부 필요 (담당: 기획자). 아래는 코드 · 씬 기준 요소 목록. 아래는 코드 · 씬에 있는 요소 목록입니다.
 
 **Intro**  (GrazeIntroSetup가 만듦)
  - background

@@ -1,0 +1,5 @@
+schema: spec-driven
+
+context: |
+  Unity 씬·프리팹 및 Inspector에 연결된 참조를 유지합니다.
+  동일 요구사항은 한 명세에서 관리하고 다른 문서는 링크로 참조합니다.
